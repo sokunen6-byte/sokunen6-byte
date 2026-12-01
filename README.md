@@ -30,12 +30,5 @@ Computer Science student focused on **Computer Software**.
   <img src="https://skillicons.dev/icons?i=cpp,cs,php,python,java,html,css,js,github,vscode,visualstudio,mysql,postgresql,sqlserver" />
 </p>
 
-
-<details open>
-<summary><b>📌My Projects </b></summary>
-<br/>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=sokunen6-byte&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251960735%3Fu%3Dd18b95aece93a7a9f9faab401e29a1e015d149d0%26v%3D4" alt="sokunen6-byte projects visual" />
-</p>
 </details>
 
