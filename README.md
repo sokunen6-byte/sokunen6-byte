@@ -1,26 +1,15 @@
-## PROFESSIONAL SUMMARY
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=sokunen6-byte&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251960735%3Fu%3Dd18b95aece93a7a9f9faab401e29a1e015d149d0%26v%3D4" alt="sokunen6-byte hero visual" />
-</p>
-
-
 
 ## I'm 20 years old, Studying at Angkor University.
 
-Computer Science Student
-
-- 📍 Based in **Cambodia, Seim Reap.**
-- 🌐 [LinkedIn ](https://www.linkedin.com/in/sokun-en-226113447/) & [Telegram](https://t.me/En126u)
-- 👥 **7** followers · **7** following
 
 ### 💻 About Me
 
-Computer Science student focused on **Computer Software**.
+
+Computer Science student passionate on **Computer Software**.
 
 * 🎓 Currently, Studying in Y3S1.
 * 💡 Interested in Software Development 
-* 🌱 improving **Java, PHP, Python & C#**
+* 🌱 I am improving **Java, PHP, Python , C# , Database...**
 * 🔧 Using **Git & GitHub** for projects
 * 🚀 Building projects to gain practical experience
 * 🔍 Looking for an ***internship***.
