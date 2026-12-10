@@ -15,8 +15,7 @@ I enjoy learning new technologies, solving problems, and building projects to im
 - 🌱 Continuously learning and improving my programming skills.
 - 🛠️ Building projects to gain practical experience.
 - 🔗 Using Git and GitHub for version control and collaboration.
-- 🎯 Looking for an internship to gain real-world IT experience.
-
+- 🎯 Looking for an internship.
 ---
 
 ## 🧰 Tech Stack & Tools
